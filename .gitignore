@@ -1,0 +1,14 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+*.log
+
+# Local planning/session artifacts
+_dev/
+.codex/
+SESSION*.md
+session*.md
+*.session.md
+PLAN.md
+mvp_prd.md
