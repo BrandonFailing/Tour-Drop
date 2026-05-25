@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/tour-drop-screenshot.png" alt="TourDrop app screenshot" width="860">
+  <img src="docs/images/tour-drop-mermaid-diagram-giga-reduced.png" alt="TourDrop workflow diagram" width="860">
 </p>
 
 # TourDrop
@@ -47,6 +47,10 @@ Everything stays local. No hosting. No terminal. No internet required after inst
 5. Click **Open Tour**.
 
 For a more detailed walkthrough, see [instructions.md](instructions.md).
+
+<p align="center">
+  <img src="docs/images/tour-drop-instructions.png" alt="TourDrop instructions: publish, locate, and open your tour" width="760">
+</p>
 
 ## Supported Tour Structure
 
