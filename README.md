@@ -38,6 +38,14 @@ http://127.0.0.1:43817/
 
 Everything stays local. No hosting. No terminal. No internet required after install.
 
+## Installation
+
+Download the latest Windows installer from the repository's **Releases** section. Use either the `.exe` setup installer or the `.msi` package, then run the installer and launch TourDrop.
+
+<p align="center">
+  <img src="docs/images/tour-drop-installation-instructions.png" alt="TourDrop installation instructions: open releases, download the Windows installer, and run it" width="860">
+</p>
+
 ## Quick Start
 
 1. Install TourDrop on Windows.
